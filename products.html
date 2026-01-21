@@ -1,0 +1,230 @@
+J
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | ADEKUNLE Provision Store</title>
+    <meta name="description"
+        content="Browse our wide range of products including Rice, Garri, Beans, Beverages, and Household items.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .product-category {
+            margin-bottom: 4rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .product-name {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">ADEKUNLE STORE</a>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="https://wa.me/2347057421201" class="btn btn-accent">Order on WhatsApp</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section"
+            style="background-color: var(--primary-color); color: white; text-align: center; padding: 3rem 0;">
+            <div class="container">
+                <h1>Our Products</h1>
+                <p>Everything you need for your home and kitchen.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+
+                <div class="product-category">
+                    <h2><i class="fas fa-utensils"></i> Food Stuffs</h2>
+                    <div class="product-grid">
+                        <div class="product-card">
+                            <i class="fas fa-seedling product-icon"></i>
+                            <div class="product-name">Rice</div>
+                            <p>Premium Parboiled & Local</p>
+                        </div>
+                        <div class="product-card">
+                            <i class="fas fa-bowl-rice product-icon"></i>
+                            <div class="product-name">Garri</div>
+                            <p>Ijebu & Yellow Garri</p>
+                        </div>
+                        <div class="product-card">
+                            <i class="fas fa-cookie product-icon"></i>
+                            <div class="product-name">Beans</div>
+                            <p>Oloyin & Drum</p>
+                        </div>
+                        <div class="product-card">
+                            <i class="fas fa-bacon product-icon"></i>
+                            <div class="product-name">Noodles & Spaghetti</div>
+                            <p>Indomie, Golden Penny</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-category">
+                    <h2><i class="fas fa-mortar-pestle"></i> Cooking Essentials</h2>
+                    <div class="product-grid">
+                        <div class="product-card">
+                            <i class="fas fa-bottle-droplet product-icon"></i>
+                            <div class="product-name">Cooking Oil</div>
+                            <p>Vegetable & Palm Oil</p>
+                        </div>
+                        <div class="product-card">
+                            <i class="fas fa-pepper-hot product-icon"></i>
+                            <div class="product-name">Seasonings</div>
+                            <p>Maggi, Curry, Thyme</p>
+                        </div>
+                        <div class="product-card">
+                            <i class="fas fa-cube product-icon"></i>
+                            <div class="product-name">Salt & Sugar</div>
+                            <p>Dangote & Mr Chef</p>
+                        </div>
+                        <div class="product-card">
+                            <i class="fas fa-jar product-icon"></i>
+                            <div class="product-name">Tomato Paste</div>
+                            <p>Gino, Sonia & Others</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-category">
+                    <h2><i class="fas fa-coffee"></i> Beverages & Snacks</h2>
+                    <div class="product-grid">
+                        <div class="product-card">
+                            <i class="fas fa-mug-hot product-icon"></i>
+                            <div class="product-name">Beverages</div>
+                            <p>Milo, Milk, Tea</p>
+                        </div>
+                        <div class="product-card">
+                            <i class="fas fa-cookie-bite product-icon"></i>
+                            <div class="product-name">Snacks</div>
+                            <p>Biscuits, Sweets, Bread</p>
+                        </div>
+                        <div class="product-card">
+                            <i class="fas fa-glass-water product-icon"></i>
+                            <div class="product-name">Drinks</div>
+                            <p>Bottled Water & Soft Drinks</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-category">
+                    <h2><i class="fas fa-pump-soap"></i> Toiletries & Household</h2>
+                    <div class="product-grid">
+                        <div class="product-card">
+                            <i class="fas fa-soap product-icon"></i>
+                            <div class="product-name">Soaps & Detergents</div>
+                            <p>Bathing & Washing</p>
+                        </div>
+                        <div class="product-card">
+                            <i class="fas fa-tooth product-icon"></i>
+                            <div class="product-name">Personal Care</div>
+                            <p>Toothpaste, Creams</p>
+                        </div>
+                        <div class="product-card">
+                            <i class="fas fa-broom product-icon"></i>
+                            <div class="product-name">Cleaning Items</div>
+                            <p>Sponge, Bleach</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" style="background-color: var(--secondary-color); text-align: center;">
+            <div class="container">
+                <h2>Didn't find what you're looking for?</h2>
+                <p style="margin-bottom: 2rem;">We likely have it in store! Contact us to confirm availability.</p>
+                <a href="https://wa.me/2347057421201" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Ask on
+                    WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ADEKUNLE Store</h3>
+                    <p>Providing quality provision and groceries to our community.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> 07057421201</p>
+                    <p><i class="fas fa-envelope"></i> info@adekunlestore.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 20 Bello Street, Near Ajegunle Market, Oyo, Nigeria</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ADEKUNLE Provision Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
